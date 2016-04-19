@@ -1,0 +1,1 @@
+Tuesday, April 19 [Eric Lytle] - Collaboration Diagram : Super uploaded. This diagram is the overall logic of the system in a collaboration diagram. There will need to be 2 sub diagrams: MarkDvdReturned and CalculateLateFee. These two have enough logic behind them, they warrant a small (Sub) collaboration diagram to show their logic. 
